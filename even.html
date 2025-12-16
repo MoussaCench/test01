@@ -1,0 +1,25 @@
+<button id="btn">click</button>
+<input type="text" placeholder="tape...." id="input">
+<input id="search" placeholder="search">
+<h1 id="h1"></h1>
+<form action="" id="form">
+    <input type="text">
+    <button type="submit">envoyer</button>
+</form>
+<script>
+    document.getElementById("btn").addEventListener("click", () =>{
+        alert("Vous avez cliquer")
+    });
+    document.getElementById("input").addEventListener("input", () =>{
+        console.log("Vous ecrivez")
+        let t =document.getElementById("input").value
+        document.getElementById("h1").textContent=t;
+    });
+    document.getElementById("search").addEventListener("keyup", ()=>{
+        console.log("vous avez lacher");
+    });
+    document.getElementById("form").addEventListener("submit",(e) =>{
+        e.preventDefault();
+        alert("formulaire envoyer");
+    });
+</script>

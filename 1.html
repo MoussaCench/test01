@@ -1,0 +1,35 @@
+<p id="p">Je suis un paragraphe</p>
+<button id="bp">Changer Couluer</button>
+
+<p id="secret">Ceci est un texte cachable.</p>
+<button id="toggle">Afficher / Cacher</button>
+
+<script>
+
+    let p = document.getElementById("p");
+    let bp = document.getElementById("bp");
+    let i = 0;
+
+    let secret = document.getElementById("secret");
+    let toggle = document.getElementById("toggle");
+
+    bp.addEventListener("click", () =>{
+        if(i==0){
+            p.style.color = "black"
+        }
+        if(p.style.color=== "black"){
+            p.style.color = "red";
+            i = 1;
+        }
+        else
+            p.style.color = "black";
+    });
+
+    toggle.addEventListener("click", () =>{
+        if(secret.style.display === "block"){
+            secret.style.display = "none";
+        }
+        else
+            secret.style.display = "block";
+    });
+</script>
